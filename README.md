@@ -61,9 +61,9 @@ Model 4 was reworked with HC3 heteroscedasticity-robust standard errors. Robust 
 ## Skills demonstrated
 
 - Multiple regression with polynomial and interaction terms
-- Confounding and omitted variable bias — reasoning about bias direction *before* fitting, then testing the prediction
+- Confounding and omitted variable bias, and how to deal with them
 - Log transformations and correct percentage interpretation (including exact conversion for large coefficients)
-- Dummy variable interpretation, including the interaction-model intercept trap
+- Dummy variable interpretation
 - Model selection via adjusted R², AIC/BIC, and hypothesis testing
 - Regression diagnostics and robust standard errors
 - Exploratory data analysis and visualization
