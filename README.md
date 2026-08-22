@@ -12,7 +12,7 @@ These three questions assist with the overarching question of "How and why some 
 
 ## Data
 
-`wage1` — 526 workers from the 1976 U.S. Current Population Survey, accessed via the [`wooldridge`](https://pypi.org/project/wooldridge/) Python package. Variables include hourly wage, years of education, potential experience, tenure with current employer, gender, marital status, race, etc....
+`wage1` dataset, with 526 workers from the 1976 U.S. Current Population Survey, accessed via the [`wooldridge`](https://pypi.org/project/wooldridge/) Python package. Variables include hourly wage, years of education, potential experience, tenure with current employer, gender, marital status, race, etc....
 
 ## Approach
 
@@ -22,10 +22,10 @@ Five specifications were estimated in sequence, allowing coefficient movement to
 
 | Model | Specification |
 |-------|---------------|
-| (1) | Education only — baseline |
+| (1) | Education only -> baseline |
 | (2) | + experience and experience² |
 | (3) | + gender |
-| (4) | + tenure, marital status, race — **final specification** |
+| (4) | + tenure, marital status, race -> **final specification** |
 | (5) | + education × gender interaction |
 
 Model 4 is preferred on adjusted R² and AIC/BIC. The Model 5 interaction was statistically insignificant, so the simpler specification was retained.
