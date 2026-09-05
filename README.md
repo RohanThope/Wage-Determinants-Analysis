@@ -25,7 +25,7 @@ Five specifications were estimated in sequence, allowing coefficient movement to
 | (1) | Education only -> baseline |
 | (2) | + experience and experience² |
 | (3) | + gender |
-| (4) | + tenure, marital status, race -> **final specification** |
+| (4) | + tenure, marital status, race -> final specification |
 | (5) | + education × gender interaction |
 
 Model 4 is preferred on adjusted R² and AIC/BIC. The Model 5 interaction was statistically insignificant, so the simpler specification was retained.
@@ -54,11 +54,11 @@ Model 4 was reworked with HC3 heteroscedasticity-robust standard errors. Robust 
 - A marriage × gender interaction, testing whether the marriage premium is primarily a male phenomenon
 - Formal diagnostic tests (Breusch–Pagan, VIF)
 
-## Built with
+## Built With
 
-- Python (pandas, statsmodels, seaborn, and NumPy libraries)
+- Python (Pandas, Statsmodels, Seaborn, and NumPy libraries)
 
-## Skills demonstrated
+## Skills Demonstrated
 
 - Multiple regression with polynomial and interaction terms
 - Confounding and omitted variable bias, and how to deal with them
